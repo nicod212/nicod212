@@ -44,6 +44,19 @@ Completed modules:
 - Git
 - Object-Oriented Programming
 
+
+## Featured Projects
+
+- [BookBot](https://github.com/nicod212/bookbot) —
+  Python command-line application for text analysis
+  and character frequency reports. Guided Boot.dev project.
+
+- [Administrative Procedures Management System](https://github.com/nicod212/administrative-procedures-system-design) —
+  Collaborative academic project focused on requirements
+  engineering, UML, relational data modeling and
+  software design patterns.
+
+
 ## Professional Interests
 
 - Backend development
