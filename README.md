@@ -56,6 +56,9 @@ Completed modules:
   engineering, UML, relational data modeling and
   software design patterns.
 
+- [Asteroids Game](https://github.com/nicod212/asteroids-game) —
+  2D arcade game built with Python and Pygame, applying
+  object-oriented programming and collision detection.
 
 ## Professional Interests
 
